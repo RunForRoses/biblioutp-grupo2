@@ -1,15 +1,17 @@
 {
   "name": "api-express",
   "version": "1.0.0",
-  "main": "index.js",
-   "type": "module",
+  "main": "src/index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "sync-core": "node -e \"require('fs').cpSync('../core-js','src/core',{recursive:true})\""
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Backend real con Express y JWT para BiblioUTP",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",

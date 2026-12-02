@@ -23,9 +23,12 @@
 
    cd core-js | npm test
 
-2. **API Simulada (api-mock):**
+2. **API Simulada (api-mock - Avances 1 al 4):**
 
    cd api-mock | npm run api
+
+   *(o **Backend Real Express + JWT** para el Avance 5)*:
+   cd api-express | npm run dev
 
 3. **Panel Administrador (angular-admin):**
 

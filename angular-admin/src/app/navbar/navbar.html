@@ -8,14 +8,21 @@
     </div>
 
     <nav class="nav-links">
-        <a routerLink="/libros" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
-            Catálogo
-        </a>
-        <a routerLink="/libros/nuevo" routerLinkActive="active">
-            + Nuevo Libro
-        </a>
-        <a routerLink="/prestamos" routerLinkActive="active">
-            Préstamos
-        </a>
+        @if (auth.estaAutenticado()) {
+            <a routerLink="/libros" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+                Catálogo
+            </a>
+            <a routerLink="/libros/nuevo" routerLinkActive="active">
+                + Nuevo Libro
+            </a>
+            <a routerLink="/prestamos" routerLinkActive="active">
+                Préstamos
+            </a>
+            <button type="button" (click)="salir()" style="background:none; border:1px solid #cbd5e1; border-radius:8px; padding:6px 12px; cursor:pointer; font:inherit; font-size:13px; color:#b91c1c; font-weight:600;">
+                Salir
+            </button>
+        } @else {
+            <a routerLink="/login" routerLinkActive="active">Iniciar Sesión</a>
+        }
     </nav>
 </header>
