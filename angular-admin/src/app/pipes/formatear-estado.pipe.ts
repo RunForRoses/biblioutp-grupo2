@@ -11,17 +11,17 @@ export class FormatearEstadoPipe implements PipeTransform {
     const estado = valor.toLowerCase().trim();
     switch (estado) {
       case 'disponible':
-        return '🟢\u00A0Disponible';
+        return '🟢 Disponible';
       case 'agotado':
-        return '🔴\u00A0Agotado';
+        return '🔴 Agotado';
       case 'aprobada':
-        return '✅\u00A0Aprobada';
+        return '✅ Aprobada';
       case 'pendiente':
-        return '⏳\u00A0Pendiente';
+        return '⏳Pendiente';
       case 'rechazada':
-        return '❌\u00A0Rechazada';
+        return '❌ Rechazada';
       case 'devuelto':
-        return '🔵\u00A0Devuelto';
+        return '🔵 Devuelto';
       default:
         return valor.charAt(0).toUpperCase() + valor.slice(1);
     }
