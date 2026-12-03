@@ -43,7 +43,7 @@ export const crearPrestamo = async (req, res, next) => {
     }
 
     // Validador de formato y cruce de horarios (core-js)
-    const datosValidar = { ...req.body, libroId, correo: req.body.correo || usuario.correo, codigo: req.body.codigo || usuario.codigo };
+    const datosValidar = { ...req.body, libroId, correo: usuario.correo, codigo: usuario.codigo };
     const prestamosActivos = db.prestamos.filter((p) => p.estado !== 'rechazada' && p.estado !== 'devuelto');
     const validacion = validarDatosPrestamo(datosValidar, prestamosActivos);
 
